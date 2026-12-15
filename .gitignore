@@ -52,3 +52,12 @@ logs/
 *.env
 .env.*
 secrets.*
+
+# Mon environnement virtuel
+myenv/
+
+# Modèles entraînés
+*.pt
+
+# Données
+*.csv
